@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Student Profile</h1>
+    <h2 id="studentName">Smaranika</h2>
+</header>
+
+<!-- About Me -->
+<section>
+    <h3>About Me</h3>
+    <p>
+        Name: Smaranika <br>
+        Class: UG Student <br>
+        Hobbies: Coding, Makeup, Music
+    </p>
+</section>
+
+<!-- Subjects -->
+<section>
+    <h3>Subjects</h3>
+    <ul class="subjects">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>EVS</li>
+    </ul>
+
+    <input type="text" id="newSubject" placeholder="Add Subject">
+    <button onclick="addSubject()">Add</button>
+</section>
+
+<!-- Goals -->
+<section>
+    <h3>Goals</h3>
+    <ol>
+        <li>Become Web Developer</li>
+        <li>Build Projects</li>
+        <li>Get Internship</li>
+    </ol>
+</section>
+
+<!-- Image -->
+<section>
+    <h3>Profile Image</h3>
+    <img src="smaru.jpeg"Profile Image" class="profile-img" width="100">
+</section>
+
+<!-- Marks Table -->
+<section>
+    <h3>Marks</h3>
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>JavaScript</td>
+            <td>88</td>
+        </tr>
+    </table>
+
+    <button onclick="calculateAverage()">Show Average</button>
+    <p id="avg"></p>
+</section>
+
+<!-- Favorite Website -->
+<section>
+    <h3>Favorite Website</h3>
+    <a href="https://www.google.com" target="_blank" class="link">Visit Google</a>
+</section>
+
+<!-- Contact Form -->
+<section>
+    <h3>Contact Me</h3>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Name"><br>
+        <input type="text" id="class" placeholder="Class"><br>
+        <textarea id="message" placeholder="Message"></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<!-- Dark Mode -->
+<button onclick="toggleMode()">Toggle Dark Mode</button>
+
+<script src="script.js"></script>
+</body>
+</html>
